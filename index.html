@@ -1,49 +1,67 @@
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071220">
-  <meta name="description" content="Taller interactivo de LEGO MINDSTORMS Robot Inventor — vinculación con la comunidad, 90 minutos.">
-  <title>TRICKY LAB · Vinculación con la comunidad</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div id="app" class="app">
-    <header class="topbar">
-      <a class="brand" href="#inicio" aria-label="Tricky Lab, ir al inicio">
-        <span class="brandmark" aria-hidden="true">▦</span>
-        <span>TRICKY<span class="brand-accent">LAB</span></span>
-        <small>VINCULACIÓN CON LA COMUNIDAD</small>
-      </a>
-      <div class="top-center" id="chapter">BIENVENIDA · 0:00–0:10</div>
-      <div class="top-actions">
-        <button type="button" id="notesBtn" class="small-btn" title="Notas de los expositores (N)" aria-pressed="false">Notas</button>
-        <button type="button" id="pauseBtn" class="small-btn" title="Pantalla de atención visual (P)">Pausa visual</button>
-        <button type="button" id="fullscreenBtn" class="small-btn" title="Pantalla completa (F)">⛶</button>
-      </div>
-    </header>
-    <main class="stage" id="stage">
-      <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-      <div id="slide" class="slide" aria-live="polite"></div>
-      <aside id="notesPanel" class="notes-panel" aria-label="Notas para los expositores" hidden>
-        <div class="notes-head"><strong>GUÍA DEL EXPOSITOR</strong><button id="closeNotes" aria-label="Cerrar notas">×</button></div>
-        <div id="notesContent"></div>
-        <p class="notes-footer">Una persona habla a la vez · Espera a la intérprete · No hablar durante las demostraciones.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Aprende robótica · Taller de robótica UDLA</title>
+    <link rel="icon" href="assets/marca.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="lesson.js"></script>
+    <script defer src="lab.js"></script>
+    <script defer src="activities.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div id="deck">
+      <header class="top">
+        <div class="brand">
+          <img src="assets/marca.svg" alt="" /><strong>Tricky Lab</strong
+          ><span class="institution"
+            ><abbr
+              title="Universidad de las Américas"
+              style="text-decoration: none"
+              >UDLA</abbr
+            >
+            <b>·</b> Vinculación con la Sociedad</span
+          >
+        </div>
+        <nav class="tools" aria-label="Herramientas de presentación">
+          <button id="indexBtn"></button><button id="notesBtn"></button
+          ><button id="fullBtn"></button>
+        </nav>
+      </header>
+      <main id="main" tabindex="-1">
+        <section id="slide" aria-label="Diapositiva actual"></section>
+        <div id="veil" hidden></div>
+      </main>
+      <aside class="attention" aria-label="Dirección de la mirada">
+        <span class="att-title" id="attentionLabel"></span>
+        <div id="targets" role="group" aria-label="Mirar a"></div>
+        <button id="resetBtn"></button>
       </aside>
-    </main>
-    <footer class="bottom">
-      <div class="bottom-left"><span class="live-dot"></span><span id="sectionName">TRICKY LAB</span></div>
-      <div class="progress-wrapper"><div class="progress-track"><div id="progressBar"></div></div><span id="counter">01 / 18</span></div>
-      <div class="bottom-controls">
-        <button type="button" id="prevBtn" aria-label="Diapositiva anterior">←</button>
-        <button type="button" id="mapBtn" title="Mapa de la clase" aria-label="Índice de diapositivas">☷</button>
-        <button type="button" id="nextBtn" aria-label="Diapositiva siguiente">→</button>
+      <footer>
+        <div class="position"><strong id="num"></strong><span>/ 24</span></div>
+        <div id="progress" aria-hidden="true"></div>
+        <div class="navbtn">
+          <button id="prev"></button><button id="next"></button>
+        </div>
+      </footer>
+    </div>
+    <dialog id="index">
+      <div class="dialog-head">
+        <div>
+          <div class="over">TALLER DE ROBÓTICA</div>
+          <h2>Índice de la clase</h2>
+        </div>
+        <button id="closeIndex" aria-label="Cerrar índice"></button>
       </div>
-    </footer>
-    <div id="mapOverlay" class="overlay" hidden><div class="map-dialog" role="dialog" aria-label="Mapa de la presentación"><div class="map-heading"><h2>Mapa del taller</h2><button type="button" id="closeMap" aria-label="Cerrar">×</button></div><div id="mapGrid" class="map-grid"></div></div></div>
-    <div id="visualPause" class="overlay visual-pause" hidden><div class="focus-view"><div class="focus-icon">👀</div><h2>AHORA MIRAMOS</h2><p>Observemos el robot en silencio</p><button id="resumeBtn">Continuar →</button></div></div>
-  </div>
-  <script src="app.js"></script>
-</body>
+      <div id="chapters"></div>
+    </dialog>
+    <div id="status" role="status" class="sr"></div>
+    <noscript
+      >Activa JavaScript en el navegador para usar el taller
+      interactivo.</noscript
+    >
+  </body>
 </html>

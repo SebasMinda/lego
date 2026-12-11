@@ -1,0 +1,110 @@
+{
+  "activities.js": {
+    "mtime": 1796956484.8618033,
+    "seen": 1796956499.4560206,
+    "ast_hash": "4f65c1769be970ebf15ccaba2facefa7",
+    "semantic_hash": ""
+  },
+  "app.js": {
+    "mtime": 1796956484.811489,
+    "seen": 1796956499.4560206,
+    "ast_hash": "bfb3422a580b0ad77e9a7601210aeb36",
+    "semantic_hash": ""
+  },
+  "lab.js": {
+    "mtime": 1796956484.9566522,
+    "seen": 1796956499.4560206,
+    "ast_hash": "2280639e31b4e2b9c202571a0dd25725",
+    "semantic_hash": ""
+  },
+  "lesson.js": {
+    "mtime": 1796956484.8846798,
+    "seen": 1796956499.4560206,
+    "ast_hash": "719c97ebf1ab6b1bb46ae2913795a9c9",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796956453.2784643,
+    "seen": 1796956499.4560206,
+    "ast_hash": "ec4a7110c40b157b451cd41b2b9f0ee7",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1796956485.2112575,
+    "seen": 1796956499.4560206,
+    "ast_hash": "f287ad0f980d9353407cffb221d6fce3",
+    "semantic_hash": ""
+  },
+  "assets/bastidor.webp": {
+    "mtime": 1796955581.1747696,
+    "seen": 1796956499.4560206,
+    "ast_hash": "444f471a1255ff963e8dfe1156557626",
+    "semantic_hash": ""
+  },
+  "assets/bateria.webp": {
+    "mtime": 1796955947.3871489,
+    "seen": 1796956499.4560206,
+    "ast_hash": "d2c282684cd1aa5318b4466c3be14a4c",
+    "semantic_hash": ""
+  },
+  "assets/brazo.webp": {
+    "mtime": 1796955602.4340432,
+    "seen": 1796956499.4560206,
+    "ast_hash": "3a53ede9eaaf12f83cb9ca95f4ce362a",
+    "semantic_hash": ""
+  },
+  "assets/color.webp": {
+    "mtime": 1796955947.0965095,
+    "seen": 1796956499.4560206,
+    "ast_hash": "521a6a74460f256a2c5b31b74416c525",
+    "semantic_hash": ""
+  },
+  "assets/distancia.webp": {
+    "mtime": 1796955602.69129,
+    "seen": 1796956499.4560206,
+    "ast_hash": "3d9313b3b8b79f40886d9a5624a5ce8d",
+    "semantic_hash": ""
+  },
+  "assets/hub.webp": {
+    "mtime": 1796955947.8210733,
+    "seen": 1796956499.4560206,
+    "ast_hash": "db68d057af4b401c8b94ecc37d2efdf4",
+    "semantic_hash": ""
+  },
+  "assets/inferior.webp": {
+    "mtime": 1796955581.1150155,
+    "seen": 1796956499.4560206,
+    "ast_hash": "7a01a69b0612332c2ac512bbc9685043",
+    "semantic_hash": ""
+  },
+  "assets/marca.svg": {
+    "mtime": 1796955004.741331,
+    "seen": 1796956499.4560206,
+    "ast_hash": "7961e85c981dac502878b49478530d67",
+    "semantic_hash": ""
+  },
+  "assets/motor.webp": {
+    "mtime": 1796955578.7029257,
+    "seen": 1796956499.4560206,
+    "ast_hash": "e8dd3edb08837ec6af5ce021722b1336",
+    "semantic_hash": ""
+  },
+  "assets/posterior.webp": {
+    "mtime": 1796955580.1342726,
+    "seen": 1796956499.4560206,
+    "ast_hash": "502e4db4b0705ba129f1efb125c4d81f",
+    "semantic_hash": ""
+  },
+  "assets/rueda.webp": {
+    "mtime": 1796954972.4321494,
+    "seen": 1796956499.4560206,
+    "ast_hash": "cb7c781e4f3de6106eb84f263db7c67b",
+    "semantic_hash": ""
+  },
+  "assets/tricky.webp": {
+    "mtime": 1796954971.7125056,
+    "seen": 1796956499.4560206,
+    "ast_hash": "51ac233bf959760d223b26c1236e5f57",
+    "semantic_hash": ""
+  }
+}
